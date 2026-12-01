@@ -5,7 +5,7 @@
 - Entry: a warm coral robot buddy with happy closed-arc eyes, rosy cheeks and a heart-tipped antenna, hugging a cream latte mug with both hands; steam curls into a tiny heart, coffee beans at its feet. Drawn with code (Pillow, `draw.py`), deterministic.
 - Repo: https://github.com/berkahmuse/robot-coffee-buddy-berkahmuse (public)
 - Local repo: ~/workspace/makefun-robotcoffee-20261201/engine-berkahmuse/
-- Commit: 5f9acf7228aa6013b2c905629c91ab7acd899726 (branch main)
+- Commit: db2b911ff68e16496b2fa4f3420715c2ff6a412a (branch main; entry code commit 5f9acf7228aa6013b2c905629c91ab7acd899726)
 - Anchor: drand quicknet round 34431835, signature b2fe65754c86cc6eb91915ddf841d38422c53090949462f5b40b4f9a7879df06a6504e3175a0d5c2cd2454ef8347f19b (quoted before the first write to the repo)
 - Self-check: `draw.py` run twice → byte-identical entry.png, 1024x1024 PNG, 104,084 bytes, sha256 5518534fa10ca7b2aafb1ceaa6f1c1bdde7b2642a971a534ac3651266ac4dd91. `main.ts` run twice into separate output dirs → same sha256. Visual check at full size: robot + coffee cup are the clear subject, warm and expressive, no clipping or overlap.
 - Verifier verdict: (pending — separate verifier)
